@@ -100,7 +100,7 @@ class _HomePageState extends ConsumerState<HomePage> {
                   ChoiceChip(
                     label: Text(l.trendingWeek),
                     selected: _window == 'week',
-                    onSelected: (_) => setState(() => _window == 'week'),
+                    onSelected: (_) => setState(() => _window = 'week'),
                   ),
                 ],
               ),

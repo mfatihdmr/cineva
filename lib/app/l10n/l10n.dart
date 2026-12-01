@@ -209,6 +209,9 @@ class L10n {
   String get rateApp => t('Uygulamayı puanla', 'Rate the app');
   String get notifications => t('Bildirimler', 'Notifications');
   String get followPeople => t('Takip edilen kişiler', 'Followed people');
+  String get noFollowedPeople => t(
+      'Henüz kimseyi takip etmiyorsun. Kişileri arayıp takip edebilirsin.',
+      'You are not following anyone yet. Search for people to follow them.');
   String get myLists => t('TMDB listelerim', 'My TMDB lists');
   String get tmdbAccount => t('TMDB hesabı', 'TMDB account');
   String get signIn => t('TMDB ile giriş yap', 'Sign in with TMDB');
